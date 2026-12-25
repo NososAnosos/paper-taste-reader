@@ -8,7 +8,11 @@ The feed is a fine dataset and a fine digest. This app is the missing chair by
 the window: the day's items as a swipeable deck of cards you can actually read
 and sort on a phone.
 
-![The deck, light mode](docs/screenshot-deck.png)
+<img src="docs/screenshot-deck-dark.png" width="300" alt="The deck in dark mode: a paper with a +15 taste boost from the reader's likes">
+
+## Screenshots
+
+<img src="docs/screenshot-deck-light.png" width="270" alt="The deck in light mode"> <img src="docs/screenshot-blog-dark.png" width="270" alt="A blog essay card with its why-it-ranked-here footnotes"> <img src="docs/screenshot-taste-light.png" width="270" alt="A paper with a +3 taste boost"> <img src="docs/screenshot-caught-up.png" width="270" alt="The caught-up state when the edition is read">
 
 ## What it does
 
